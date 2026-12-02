@@ -1,0 +1,4 @@
+# large dataset, downloaded from Kaggle (see Credit_Card_Fraud_Detection.ipynb)
+Datasets/creditcard.csv
+.ipynb_checkpoints/
+.DS_Store

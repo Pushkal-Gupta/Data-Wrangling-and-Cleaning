@@ -19,10 +19,10 @@ No scripts, tests, linter or build. The only check is re-running a notebook top 
 ## Layout
 
 - `Datasets/`: input CSVs (`StudentsPerformance.csv`, `world_population.csv`, `dataCovid.csv`, `popCovid.csv`).
-- `EDA/EDA using Python.ipynb`: StudentsPerformance EDA. Reads an absolute path (`/Users/pushkalgupta/Desktop/Datasets/...`).
-- `EDA/EDA2 using Python.ipynb`: world population EDA. Reads an absolute path.
+- `EDA/EDA using Python.ipynb`: StudentsPerformance EDA. Reads `../Datasets/StudentsPerformance.csv`.
+- `EDA/EDA2 using Python.ipynb`: world population EDA. Reads `../Datasets/world_population.csv`.
 - `EDA/Covid-EDA.ipynb`: COVID data cleaning and EDA; reads `dataCovid.csv`/`popCovid.csv` by bare name; uses `tabulate`.
-- `EDA/Credit_Card_Fraud_Detection.ipynb`: reads `/content/creditcard.csv` (Colab; not in repo); includes a scikit-learn logistic regression.
+- `EDA/Credit_Card_Fraud_Detection.ipynb`: reads `../Datasets/creditcard.csv`, which is not committed (Kaggle download, gitignored); includes a scikit-learn logistic regression.
 
 ## Conventions
 

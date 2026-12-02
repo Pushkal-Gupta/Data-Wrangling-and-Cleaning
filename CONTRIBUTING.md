@@ -5,7 +5,7 @@ This repository is a learning log of data wrangling, cleaning and exploratory an
 ## What contributions are welcome
 
 - Fixes to cleaning steps that are wrong (bad type conversions, dropped rows that should be kept, mishandled missing values).
-- Reproducibility fixes, such as replacing hard-coded absolute paths with paths relative to the repository.
+- Reproducibility fixes: anything that stops a notebook running on a fresh clone.
 - Clearer markdown explanations, typo fixes and better validation plots in existing notebooks.
 - New cleaning or EDA notebooks on small, openly licensed datasets (open an issue first, see below).
 
@@ -31,13 +31,7 @@ pip install pandas numpy matplotlib seaborn tabulate jupyter
 
 There are no automated tests. Check a change by re-running the notebook you touched top to bottom with a fresh kernel ("Restart & Run All") and confirming every cell runs and the outputs make sense.
 
-Be aware that the notebooks do not all load data the same way yet:
-
-- `EDA using Python.ipynb` and `EDA2 using Python.ipynb` read from absolute paths on the owner's machine. Point them at `Datasets/` locally to run them.
-- `Covid-EDA.ipynb` reads `dataCovid.csv` and `popCovid.csv` by bare file name.
-- `Credit_Card_Fraud_Detection.ipynb` reads `/content/creditcard.csv` (a Colab path); that dataset is not in the repository.
-
-Fixing these to use relative paths into `Datasets/` is a welcome change. Do not commit a path edit that only works on your machine.
+Run the notebooks from inside `EDA/`: they read their data from `../Datasets/`. The one exception is `creditcard.csv` for `Credit_Card_Fraud_Detection.ipynb`, which is too large to commit; download it from [Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) into `Datasets/` (it is gitignored). Keep data paths relative; do not commit a path that only works on your machine.
 
 ## Making a change
 
